@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Event Planner</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <h1 class="brand">Event Management System</h1>
+      <nav>
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="manage-event.html" class="nav-link">Manage Event</a>
+        <a href="event-planner.html" class="nav-link">Event Planner</a>
+        <a href="invitation-card.html" class="nav-link">Invitation Card</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page">
+    <h2>Event Planner – Tasks</h2>
+
+    <section class="form-card">
+      <label>Task</label>
+      <input id="task-title" placeholder="Task name (eg. book caterer)" />
+      <div class="row">
+        <div>
+          <label>Due Date</label>
+          <input id="task-date" type="date" />
+        </div>
+        <div>
+          <label>Priority</label>
+          <select id="task-priority">
+            <option value="low">Low</option>
+            <option value="normal" selected>Normal</option>
+            <option value="high">High</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-actions">
+        <button id="add-task" class="btn">Add Task</button>
+        <button id="clear-tasks" class="btn ghost">Clear Tasks</button>
+      </div>
+    </section>
+
+    <section class="list-card">
+      <h3>Task Checklist</h3>
+      <ul id="tasks-list" class="list"></ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

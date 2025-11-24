@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Invitation Card Creator</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- html2canvas for download -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <h1 class="brand">Event Management System</h1>
+      <nav>
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="manage-event.html" class="nav-link">Manage Event</a>
+        <a href="event-planner.html" class="nav-link">Event Planner</a>
+        <a href="invitation-card.html" class="nav-link">Invitation Card</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page">
+    <h2>Invitation Card Creator</h2>
+
+    <section class="form-card col-2">
+      <div>
+        <label>Template</label>
+        <select id="template">
+          <option value="classic">Classic</option>
+          <option value="modern">Modern</option>
+          <option value="minimal">Minimal</option>
+          <option value="wedding">Wedding</option>
+          <option value="birthday">Birthday</option>
+          <option value="party">Party</option>
+          <option value="anniversary">Anniversary</option>
+          <option value="neon">Neon</option>
+          <option value="festival">Festival</option>
+        </select>
+
+        <label>Event Title</label>
+        <input id="card-title" placeholder="You're invited!" />
+
+        <label>Host / By</label>
+        <input id="card-host" placeholder="Host name" />
+
+        <label>Date & Time</label>
+        <input id="card-datetime" placeholder="e.g. Dec 1, 2025 • 6:00 PM"/>
+
+        <label>Location</label>
+        <input id="card-location" placeholder="Venue / Address" />
+
+        <div class="form-actions">
+          <button id="update-card" class="btn">Preview</button>
+          <button id="download-card" class="btn ghost">Download PNG</button>
+        </div>
+      </div>
+
+      <div>
+        <div id="card-preview" class="invitation-preview">
+          <div class="inv-content">
+            <h3 id="p-title">You're invited!</h3>
+            <p id="p-host">Hosted by — Host Name</p>
+            <p id="p-datetime">Date • Time</p>
+            <p id="p-location">Location details</p>
+          </div>
+        </div>
+        <p class="muted small">Tip: customize fields and click "Download PNG".</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

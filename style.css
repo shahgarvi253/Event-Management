@@ -1,0 +1,295 @@
+/* === Reset & base === */
+*{box-sizing:border-box;margin:0;padding:0}
+
+:root{
+  --bg:#f1c2d6;
+  --card:#deedf4;
+  --muted:#11579c;
+  --primary:#0a9099;
+}
+
+body{
+  font-family:Inter, Poppins, system-ui, Arial, sans-serif;
+  background:var(--bg);
+  color:#792626;
+  font-size:16px;
+}
+
+.container{
+  width:98%;
+  max-width:1200px;
+  margin:0 auto;
+  padding:20px;
+}
+
+/* ----------------------------------- */
+/* HEADER */
+/* ----------------------------------- */
+
+.header{
+  background:rgba(232,246,248,0.91);
+  border-bottom:4px solid #ddd;
+  backdrop-filter:blur(6px);
+  padding:10px 0;
+}
+
+.nav{
+  display:flex;
+  align-items:flex-end;
+  justify-content:space-between;
+}
+
+.brand{
+  font-size:30px;
+  font-weight:700;
+  color:#6a2525;
+  text-align:left;
+}
+
+nav{
+  display:flex;
+  gap:20px;
+  align-items:flex-end;
+}
+
+nav a{
+  color:var(--primary);
+  text-decoration:none;
+  font-size:16px;
+  font-weight:600;
+}
+nav a:hover{color:#07347b}
+
+/* ----------------------------------- */
+/* HOME PAGE */
+/* ----------------------------------- */
+
+.main-home{padding:40px 0}
+.intro{text-align:center;margin-bottom:30px}
+.intro h2{
+  font-size:36px;color:#07347b;margin-bottom:10px
+}
+.intro p{color:var(--muted);font-size:18px}
+
+.cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:25px;
+}
+
+.card{
+  background:var(--card);
+  padding:25px;
+  border-radius:16px;
+  box-shadow:0 6px 18px rgba(48, 100, 210, 0.08);
+  text-align:center;
+}
+.card-icon{font-size:40px;margin-bottom:10px}
+.card h3{margin-bottom:6px;font-size:22px}
+.card p{color:var(--muted);font-size:16px}
+
+/* Buttons */
+.btn{
+  display:inline-block;
+  padding:12px 18px;
+  border-radius:10px;
+  background:var(--primary);
+  color:#fff;
+  text-decoration:none;
+  font-weight:600;
+  font-size:16px;
+  margin-top:10px;
+}
+
+.btn.ghost{
+  background:#ffffff;
+  border:2px solid var(--primary);
+  color:var(--primary);
+}
+
+.btn.small {
+  background: #0a9099;
+  color: #ffffff ;   
+  border: 2px solid #0a9099 ;
+}
+
+.btn.small.ghost {
+  background: #ffffff;
+  color: #0a9099 ;  
+  border: 2px solid #0a9099 ;
+}
+
+
+/* ----------------------------------- */
+/* PAGES (Manage, Planner, Invite) */
+/* ----------------------------------- */
+
+.page{padding:30px 0}
+
+/* GAP between cards */
+.form-card{
+  background:var(--card);
+  padding:20px;
+  border-radius:14px;
+  box-shadow:0 6px 18px rgba(16,24,40,.06);
+  margin-bottom:30px;  /* Increased gap */
+}
+
+.form-actions {
+  margin-bottom: 25px;  /* adds space under preview + download buttons */
+}
+
+.list-card{
+  background:var(--card);
+  padding:20px;
+  border-radius:14px;
+  box-shadow:0 6px 18px rgba(16,24,40,.06);
+}
+
+/* Labels */
+.form-card label{
+  display:block;
+  margin:8px 0 6px;
+  font-weight:600;
+  font-size:16px;
+  color:#000;
+}
+
+/* Inputs */
+input[type="text"], input[type="date"], input[type="time"], textarea, select{
+  width:100%;
+  padding:14px;
+  border-radius:8px;
+  border:1px solid #d8e0ec;
+  font-size:16px;
+  background:#fff;
+}
+
+textarea{resize:vertical}
+
+.row{display:flex;gap:15px}
+.row > div{flex:1}
+
+/* ----------------------------------- */
+/* LISTS */
+/* ----------------------------------- */
+
+.list{list-style:none;padding:0;margin:0}
+
+.list-item{
+  padding:14px;
+  border-radius:12px;
+  border:1px solid #b1b3b4;
+  margin-bottom:10px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+
+.small{font-size:14px;color:var(--muted)}
+
+.task-row{
+  display:flex;
+  gap:10px;
+  align-items:center;
+  width:100%;
+  cursor:pointer;
+  font-size:16px; /* FIXED from 160px bug */
+}
+
+/* ----------------------------------- */
+/* INVITATION PREVIEW */
+/* ----------------------------------- */
+
+.invitation-preview{
+  width:100%;
+  height:500px;
+  border-radius:12px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:20px;
+  position:relative;
+  box-shadow:inset 0 2px 0 rgba(255,255,255,0.35);
+  transition: all .3s ease;
+}
+
+.inv-content{text-align:center;padding:20px;border-radius:10px}
+.inv-content h3{font-size:34px;margin-bottom:10px}
+.inv-content p{font-size:18px;margin:6px 0;color:inherit}
+
+/* ----------------------------------- */
+/* INVITATION TEMPLATES */
+/* ----------------------------------- */
+
+/* CLASSIC */
+#card-preview.classic{
+  background:linear-gradient(135deg,#f6edd3,#f3dfac)!important;
+  border:3px solid #c49a3a!important;
+  color:#2b1f08!important;
+}
+
+/* MODERN */
+#card-preview.modern{
+  background:linear-gradient(135deg,#f7ea2f,#8d26b2)!important;
+  border:3px solid #6a25d8!important;
+  color:#fff!important;
+}
+
+/* MINIMAL */
+#card-preview.minimal{
+  background:#ffeded!important;
+  border:3px dashed #b4b4b4!important;
+  color:#222!important;
+}
+
+/* WEDDING */
+#card-preview.wedding{
+  background:linear-gradient(180deg,#eb4242,#e5be75)!important;
+  border:2px solid rgba(10,10,10,0.06)!important;
+  color:#2b2b2b!important;
+}
+
+/* BIRTHDAY */
+#card-preview.birthday{
+  background:radial-gradient(circle at 10% 10%, #e2bcc6 0%, #ded7b4 30%, #b7e0ec 100%)!important;
+  border:2px solid #da617f!important;
+  color:#222!important;
+}
+
+/* PARTY */
+#card-preview.party{
+  background:linear-gradient(135deg,#0a2682,#1c044d)!important;
+  border:2px solid rgba(255,255,255,0.06)!important;
+  color:#e6f7ff!important;
+}
+
+/* ANNIVERSARY */
+#card-preview.anniversary{
+  background:linear-gradient(180deg,#e60aaf,#ff0278)!important;
+  border:3px solid #f8af04!important;
+  color:#f6e9ca!important;
+}
+
+/* NEON */
+#card-preview.neon{
+  background:radial-gradient(circle at 10% 10%, #0ff 0%, #000000 40%)!important;
+  border:2px solid rgba(0,255,200,0.2)!important;
+  color:#eaffff!important;
+}
+
+/* FESTIVAL */
+#card-preview.festival{
+  background:linear-gradient(135deg,#f6d080,#f5638f)!important;
+  border:3px solid #e87f0f!important;
+  color:#422c09!important;
+}
+
+/* ----------------------------------- */
+/* RESPONSIVE */
+/* ----------------------------------- */
+@media(max-width:720px){
+  .row{flex-direction:column}
+  nav{display:none}
+  .brand{text-align:center;width:100%}
+}

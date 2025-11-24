@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Manage Events</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <h1 class="brand">Event Management System</h1>
+      <nav>
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="manage-event.html" class="nav-link">Manage Event</a>
+        <a href="event-planner.html" class="nav-link">Event Planner</a>
+        <a href="invitation-card.html" class="nav-link">Invitation Card</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page">
+    <h2>Manage Events</h2>
+
+    <section class="form-card">
+      <label>Event Title</label>
+      <input id="ev-name" placeholder="Event title" />
+      <div class="row">
+        <div>
+          <label>Date</label>
+          <input id="ev-date" type="date" />
+        </div>
+        <div>
+          <label>Time</label>
+          <input id="ev-time" type="time" />
+        </div>
+      </div>
+      <label>Description</label>
+      <textarea id="ev-desc" rows="3" placeholder="Short description"></textarea>
+      <div class="form-actions">
+        <button id="save-event" class="btn">Add Event</button>
+        <button id="clear-all" class="btn ghost">Clear All</button>
+      </div>
+    </section>
+
+    <section class="list-card">
+      <h3>Upcoming Events</h3>
+      <ul id="events-list" class="list"></ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
